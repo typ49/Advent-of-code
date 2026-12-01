@@ -22,7 +22,7 @@
 
 |1|2|3|4|5|6|7|8|9|10|11|12|
 |---|---|---|---|---|---|---|---|---|---|---|---|
-|||||||||||||
+|★||||||||||||
 
 ---
 
@@ -42,7 +42,7 @@ in `Advent-of-code` reposetory
 
 ## content
 
-> [➤ **--- Day 1:  ---**](https://adventofcode.com/2026/day/1)
+> [➤ **--- Day 1: Dusty Shed ---**](https://adventofcode.com/2026/day/1)
 >
 > - [Partie 1](./day-01/day01.py)
 > - [Partie 2](./day-01/day01_2.py)
