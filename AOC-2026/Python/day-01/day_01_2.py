@@ -32,5 +32,5 @@ if __name__ == '__main__':
     test = [1,1,1,1,2,2,2,3,3,4,54,54,54,54,54,54]
 
     print(three_least_iterations(test))
-    print(day01_1("E:/GitHub/Advent-of-code/AOC-2026/day-01/test.txt"))
-    print(day01_1("E:/GitHub/Advent-of-code/AOC-2026/day-01/input.txt"))
+    print(day01_1("./AOC-2026/Python/day-01/test.txt"))
+    print(day01_1("./AOC-2026/Python/day-01/input.txt"))
